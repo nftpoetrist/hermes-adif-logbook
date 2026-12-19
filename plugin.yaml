@@ -1,0 +1,20 @@
+name: adif-logbook
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: Find and count contacts in your amateur radio logs (ADIF .adi and .adx), offline and read-only
+author: nftpoetrist
+license: MIT
+homepage: https://github.com/nftpoetrist/hermes-adif-logbook
+tags: [ham-radio, amateur-radio, adif, logbook, offline]
+requires_hermes: ">=0.23.4"
+provides_tools:
+  - qso_search
+  - qso_stats
+config_schema:
+  paths:
+    type: list
+    default: []
+    description: >-
+      ADIF logs (.adi, .adif, .adx), or folders to look for them in (subfolders included; hidden
+      folders and symbolic links are skipped).

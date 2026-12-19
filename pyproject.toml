@@ -1,0 +1,8 @@
+[project]
+name = "hermes-adif-logbook"
+version = "0.1.0"
+description = "Hermes Agent plugin: find and count contacts in ADIF amateur radio logs"
+requires-python = ">=3.11"
+license = "MIT"
+# Standard library only.
+dependencies = []
